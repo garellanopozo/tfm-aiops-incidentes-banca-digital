@@ -1,0 +1,16 @@
+# Datos descargados (varios GB, se obtienen con descargar_datos.py)
+codigo/datos/
+
+# Entornos y temporales de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Editor y sistema
+.vscode/
+Thumbs.db
+desktop.ini
+
+# La memoria no se publica en el repositorio
+*.docx
+*.pdf

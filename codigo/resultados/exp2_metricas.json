@@ -1,0 +1,352 @@
+{
+  "series": 24,
+  "puntos": 137301,
+  "ventanas": 49,
+  "resultados": {
+    "Umbral estático": {
+      "por_cuantil": {
+        "0.98": {
+          "recall": 0.8958333333333334,
+          "precision": 0.15458015267175573,
+          "f1": 0.263663890991673,
+          "detectadas": 43,
+          "ventanas": 48,
+          "alertas": 524,
+          "alertas_utiles": 81,
+          "falsas_por_1000": 3.795407813570939,
+          "retardo_relativo": 0.19491525423728814
+        },
+        "0.99": {
+          "recall": 0.875,
+          "precision": 0.16411378555798686,
+          "f1": 0.2763885232956041,
+          "detectadas": 42,
+          "ventanas": 48,
+          "alertas": 457,
+          "alertas_utiles": 75,
+          "falsas_por_1000": 3.272789581905415,
+          "retardo_relativo": 0.29459633467089896
+        },
+        "0.995": {
+          "recall": 0.8541666666666666,
+          "precision": 0.18617021276595744,
+          "f1": 0.30570941627609716,
+          "detectadas": 41,
+          "ventanas": 48,
+          "alertas": 376,
+          "alertas_utiles": 70,
+          "falsas_por_1000": 2.6216586703221383,
+          "retardo_relativo": 0.32
+        },
+        "0.999": {
+          "recall": 0.75,
+          "precision": 0.21074380165289255,
+          "f1": 0.32903225806451614,
+          "detectadas": 36,
+          "ventanas": 48,
+          "alertas": 242,
+          "alertas_utiles": 51,
+          "falsas_por_1000": 1.6363947909527075,
+          "retardo_relativo": 0.4723354610309499
+        }
+      },
+      "segundos_total": 0.002298099999279657,
+      "por_grupo": {
+        "realKnownCause": {
+          "recall": 0.7777777777777778,
+          "precision": 0.2028985507246377,
+          "f1": 0.3218390804597701,
+          "detectadas": 14,
+          "ventanas": 18,
+          "alertas": 138,
+          "alertas_utiles": 28
+        },
+        "realAWSCloudwatch": {
+          "recall": 0.9,
+          "precision": 0.17647058823529413,
+          "f1": 0.2950819672131148,
+          "detectadas": 27,
+          "ventanas": 30,
+          "alertas": 238,
+          "alertas_utiles": 42
+        }
+      }
+    },
+    "Z-score móvil": {
+      "por_cuantil": {
+        "0.98": {
+          "recall": 0.875,
+          "precision": 0.12331081081081081,
+          "f1": 0.21615905245346867,
+          "detectadas": 42,
+          "ventanas": 48,
+          "alertas": 592,
+          "alertas_utiles": 73,
+          "falsas_por_1000": 4.446538725154215,
+          "retardo_relativo": 0.31254237288135595
+        },
+        "0.99": {
+          "recall": 0.7916666666666666,
+          "precision": 0.13793103448275862,
+          "f1": 0.2349304482225657,
+          "detectadas": 38,
+          "ventanas": 48,
+          "alertas": 464,
+          "alertas_utiles": 64,
+          "falsas_por_1000": 3.427004797806717,
+          "retardo_relativo": 0.33
+        },
+        "0.995": {
+          "recall": 0.7916666666666666,
+          "precision": 0.16761363636363635,
+          "f1": 0.27665350444225073,
+          "detectadas": 38,
+          "ventanas": 48,
+          "alertas": 352,
+          "alertas_utiles": 59,
+          "falsas_por_1000": 2.51028101439342,
+          "retardo_relativo": 0.4253731343283582
+        },
+        "0.999": {
+          "recall": 0.6041666666666666,
+          "precision": 0.1724137931034483,
+          "f1": 0.2682701202590195,
+          "detectadas": 29,
+          "ventanas": 48,
+          "alertas": 203,
+          "alertas_utiles": 35,
+          "falsas_por_1000": 1.4393420150788212,
+          "retardo_relativo": 0.4701492537313433
+        }
+      },
+      "segundos_total": 0.04171330000008311,
+      "por_grupo": {
+        "realKnownCause": {
+          "recall": 0.6666666666666666,
+          "precision": 0.14074074074074075,
+          "f1": 0.23241590214067281,
+          "detectadas": 12,
+          "ventanas": 18,
+          "alertas": 135,
+          "alertas_utiles": 19
+        },
+        "realAWSCloudwatch": {
+          "recall": 0.8666666666666667,
+          "precision": 0.18433179723502305,
+          "f1": 0.3040046769950307,
+          "detectadas": 26,
+          "ventanas": 30,
+          "alertas": 217,
+          "alertas_utiles": 40
+        }
+      }
+    },
+    "EWMA": {
+      "por_cuantil": {
+        "0.98": {
+          "recall": 0.9166666666666666,
+          "precision": 0.10736196319018405,
+          "f1": 0.1922116824762856,
+          "detectadas": 44,
+          "ventanas": 48,
+          "alertas": 978,
+          "alertas_utiles": 105,
+          "falsas_por_1000": 7.47943797121316,
+          "retardo_relativo": 0.20169257421106845
+        },
+        "0.99": {
+          "recall": 0.8958333333333334,
+          "precision": 0.10831234256926953,
+          "f1": 0.19325842696629214,
+          "detectadas": 43,
+          "ventanas": 48,
+          "alertas": 794,
+          "alertas_utiles": 86,
+          "falsas_por_1000": 6.065798492117889,
+          "retardo_relativo": 0.29
+        },
+        "0.995": {
+          "recall": 0.7708333333333334,
+          "precision": 0.11965811965811966,
+          "f1": 0.20715856828634274,
+          "detectadas": 37,
+          "ventanas": 48,
+          "alertas": 585,
+          "alertas_utiles": 70,
+          "falsas_por_1000": 4.412268677176148,
+          "retardo_relativo": 0.34
+        },
+        "0.999": {
+          "recall": 0.625,
+          "precision": 0.15018315018315018,
+          "f1": 0.24217365623154163,
+          "detectadas": 30,
+          "ventanas": 48,
+          "alertas": 273,
+          "alertas_utiles": 41,
+          "falsas_por_1000": 1.9876627827278959,
+          "retardo_relativo": 0.46475660566425825
+        }
+      },
+      "segundos_total": 0.038632500002222514,
+      "por_grupo": {
+        "realKnownCause": {
+          "recall": 0.8333333333333334,
+          "precision": 0.09523809523809523,
+          "f1": 0.17094017094017092,
+          "detectadas": 15,
+          "ventanas": 18,
+          "alertas": 294,
+          "alertas_utiles": 28
+        },
+        "realAWSCloudwatch": {
+          "recall": 0.7333333333333333,
+          "precision": 0.14432989690721648,
+          "f1": 0.2411902897415818,
+          "detectadas": 22,
+          "ventanas": 30,
+          "alertas": 291,
+          "alertas_utiles": 42
+        }
+      }
+    },
+    "Estacional robusto": {
+      "por_cuantil": {
+        "0.98": {
+          "recall": 0.8958333333333334,
+          "precision": 0.15257731958762888,
+          "f1": 0.26074486827549476,
+          "detectadas": 43,
+          "ventanas": 48,
+          "alertas": 485,
+          "alertas_utiles": 74,
+          "falsas_por_1000": 3.5212474297464014,
+          "retardo_relativo": 0.295
+        },
+        "0.99": {
+          "recall": 0.875,
+          "precision": 0.16312056737588654,
+          "f1": 0.2749786507258754,
+          "detectadas": 42,
+          "ventanas": 48,
+          "alertas": 423,
+          "alertas_utiles": 69,
+          "falsas_por_1000": 3.0328992460589443,
+          "retardo_relativo": 0.3274757281553398
+        },
+        "0.995": {
+          "recall": 0.7708333333333334,
+          "precision": 0.18263473053892215,
+          "f1": 0.2953028915347377,
+          "detectadas": 37,
+          "ventanas": 48,
+          "alertas": 334,
+          "alertas_utiles": 61,
+          "falsas_por_1000": 2.3389307745030843,
+          "retardo_relativo": 0.3805970149253731
+        },
+        "0.999": {
+          "recall": 0.7083333333333334,
+          "precision": 0.21296296296296297,
+          "f1": 0.3274706867671692,
+          "detectadas": 34,
+          "ventanas": 48,
+          "alertas": 216,
+          "alertas_utiles": 46,
+          "falsas_por_1000": 1.4564770390678548,
+          "retardo_relativo": 0.494475138121547
+        }
+      },
+      "segundos_total": 10.779185699999289,
+      "por_grupo": {
+        "realKnownCause": {
+          "recall": 0.6666666666666666,
+          "precision": 0.21052631578947367,
+          "f1": 0.32,
+          "detectadas": 12,
+          "ventanas": 18,
+          "alertas": 95,
+          "alertas_utiles": 20
+        },
+        "realAWSCloudwatch": {
+          "recall": 0.8333333333333334,
+          "precision": 0.17154811715481172,
+          "f1": 0.28452463566967384,
+          "detectadas": 25,
+          "ventanas": 30,
+          "alertas": 239,
+          "alertas_utiles": 41
+        }
+      }
+    },
+    "Isolation Forest": {
+      "por_cuantil": {
+        "0.98": {
+          "recall": 0.9375,
+          "precision": 0.13851351351351351,
+          "f1": 0.24136577708006277,
+          "detectadas": 45,
+          "ventanas": 48,
+          "alertas": 592,
+          "alertas_utiles": 82,
+          "falsas_por_1000": 4.369431117203564,
+          "retardo_relativo": 0.235
+        },
+        "0.99": {
+          "recall": 0.9166666666666666,
+          "precision": 0.15083798882681565,
+          "f1": 0.25904928041866554,
+          "detectadas": 44,
+          "ventanas": 48,
+          "alertas": 537,
+          "alertas_utiles": 81,
+          "falsas_por_1000": 3.906785469499657,
+          "retardo_relativo": 0.32044776119402985
+        },
+        "0.995": {
+          "recall": 0.8958333333333334,
+          "precision": 0.16063348416289594,
+          "f1": 0.2724190238243955,
+          "detectadas": 43,
+          "ventanas": 48,
+          "alertas": 442,
+          "alertas_utiles": 71,
+          "falsas_por_1000": 3.17854694996573,
+          "retardo_relativo": 0.4088983050847458
+        },
+        "0.999": {
+          "recall": 0.7291666666666666,
+          "precision": 0.1827956989247312,
+          "f1": 0.2923114713829526,
+          "detectadas": 35,
+          "ventanas": 48,
+          "alertas": 279,
+          "alertas_utiles": 51,
+          "falsas_por_1000": 1.9533927347498286,
+          "retardo_relativo": 0.4628975265017668
+        }
+      },
+      "segundos_total": 5.1698897999986,
+      "por_grupo": {
+        "realKnownCause": {
+          "recall": 0.8888888888888888,
+          "precision": 0.132,
+          "f1": 0.22986504135829341,
+          "detectadas": 16,
+          "ventanas": 18,
+          "alertas": 250,
+          "alertas_utiles": 33
+        },
+        "realAWSCloudwatch": {
+          "recall": 0.9,
+          "precision": 0.19791666666666666,
+          "f1": 0.3244781783681215,
+          "detectadas": 27,
+          "ventanas": 30,
+          "alertas": 192,
+          "alertas_utiles": 38
+        }
+      }
+    }
+  }
+}
