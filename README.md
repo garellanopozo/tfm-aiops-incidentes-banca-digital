@@ -4,9 +4,9 @@ Código, resultados y figuras del Trabajo Fin de Estudios *«Comparativa de solu
 la detección, clasificación y diagnóstico automático de incidentes en canales digitales
 bancarios»*.
 
-**Autor:** German Arellano Pozo
-**Titulación:** Máster Universitario en Inteligencia Artificial, Universidad Internacional de La Rioja (UNIR)
-**Tipo de trabajo:** comparativa de soluciones (diciembre de 2026)
+- **Autor:** German Arellano Pozo
+- **Titulación:** Máster Universitario en Inteligencia Artificial, Universidad Internacional de La Rioja (UNIR)
+- **Tipo de trabajo:** comparativa de soluciones (diciembre de 2026)
 
 ## Qué se evalúa
 
